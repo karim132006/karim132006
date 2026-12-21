@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 188" width="960" height="188">
+  <rect width="960" height="188" rx="17" fill="#0a1220"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="44" y="88" font-size="49" font-weight="700" fill="#eff6ff">Karim Mohamed</text>
+    <text x="47" y="129" fill="#54e5bd" font-size="19" letter-spacing="2">PYTHON  /  TYPESCRIPT  /  REACT</text>
+  </g>
+  <g fill="none" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="#20334a" d="M558 36h60v40h40V36h80v20h40V36h120v40h-20m-320 0V56h40m-40 60h20v-20h40v40h-60v20h100v-40h40V76h40v40h-20v40h80v-40h40V76h40V56h-60v20h-40m-120 0v20h20m0 40h20m60-40h20v40h-20m80-40h40v20h20v40h-60v-20m80-40v20"/>
+    <path stroke="#ffcf65" stroke-width="6" d="M558 76h80v60h-20 20v-40h40V56h40v20h40v20h40v-20h20v20h-20v40h60v-20h20v20h20"/>
+  </g>
+  <circle cx="558" cy="76" r="10" fill="#54e5bd"/>
+  <circle cx="898" cy="136" r="10" fill="#ff7487"/>
+</svg>
