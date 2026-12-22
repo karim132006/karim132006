@@ -10,6 +10,11 @@ How much of a maze do you need to explore to find the shortest path? I built thi
 
 ### [Smart QR Attendance](https://github.com/karim132006/smart-qr-attendance-system2)
 
-A lecture attendance app with a QR code that refreshes every five seconds. Instructors can follow check-ins live, track late arrivals and export the roster to Excel or CSV.
+Teachers display a lecture QR code and see the class list update as students check in. They can search by student ID and export the results to Excel or CSV.
 
-**TypeScript · React · Firebase**  ·  [Open the app](https://smart-qr-attendance-system2.vercel.app)
+**TypeScript · React · Supabase**  ·  [Open the app](https://smart-qr-attendance-system2.vercel.app)  ·  [See the lecture view](https://github.com/karim132006/smart-qr-attendance-system2#run-a-lecture)
+
+### Arabic attendance apps
+
+- [**NFC Smart Attendance**](https://github.com/karim132006/nfc-smart-attendance) gives each student a one-minute pass that instructors can read by QR or NFC on compatible Android devices.
+- [**Smart Attendance · Local Server**](https://github.com/karim132006/smart-attendance-local-server) runs on a private Wi-Fi network and stores class records in SQLite on the host computer.
