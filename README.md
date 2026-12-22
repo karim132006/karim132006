@@ -1,4 +1,4 @@
-![Karim Mohamed · Software developer working with TypeScript, React, Node.js and Python](banner.svg)
+![Karim Mohamed · Software developer working with TypeScript, React, Node.js and Python](banner.png)
 
 [**Explore my portfolio ↗**](https://karim132006.github.io/) · [Project experience](https://karim132006.github.io/#experience) · [Contact](https://karim132006.github.io/#connect)
 
