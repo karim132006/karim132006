@@ -1,13 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 188" width="960" height="188">
-  <rect width="960" height="188" rx="17" fill="#0a1220"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 210" width="1080" height="210" role="img" aria-labelledby="title">
+  <title id="title">Karim Mohamed — Software developer</title>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#081425"/><stop offset="1" stop-color="#103344"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.8" fill="#73bcd1" opacity=".27"/></pattern>
+  </defs>
+  <rect width="1080" height="210" rx="22" fill="url(#bg)"/>
+  <rect x="548" width="520" height="210" rx="22" fill="url(#dots)"/>
   <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="44" y="88" font-size="49" font-weight="700" fill="#eff6ff">Karim Mohamed</text>
-    <text x="47" y="129" fill="#54e5bd" font-size="19" letter-spacing="2">PYTHON  /  TYPESCRIPT  /  REACT</text>
+    <text x="46" y="53" font-size="17" font-weight="600" letter-spacing="3.5" fill="#61e7c3">SOFTWARE DEVELOPER</text>
+    <text x="42" y="123" font-size="61" font-weight="700" letter-spacing="-2" fill="#f5f9ff">Karim Mohamed</text>
+    <text x="46" y="167" font-size="23" fill="#bed2e5">TypeScript &#160; / &#160; React &#160; / &#160; Node.js &#160; / &#160; Python</text>
   </g>
-  <g fill="none" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
-    <path stroke="#20334a" d="M558 36h60v40h40V36h80v20h40V36h120v40h-20m-320 0V56h40m-40 60h20v-20h40v40h-60v20h100v-40h40V76h40v40h-20v40h80v-40h40V76h40V56h-60v20h-40m-120 0v20h20m0 40h20m60-40h20v40h-20m80-40h40v20h20v40h-60v-20m80-40v20"/>
-    <path stroke="#ffcf65" stroke-width="6" d="M558 76h80v60h-20 20v-40h40V56h40v20h40v20h40v-20h20v20h-20v40h60v-20h20v20h20"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#29536a" stroke-width="10">
+      <path d="M588 36h96v48h-48v48h-48m0 48h96v-48h48V36h96v48h48V36h144"/>
+      <path d="M588 84h24M732 180h48V84m0 48h48v48h96v-48h48v48h48V84h-48v24m-48-72v48h-24v48h-24"/>
+    </g>
+    <path d="M588 156h72v-48h48v48h48V60h48v48h48v48h48v-48h48V60h72" stroke="#61e7c3" stroke-width="6"/>
+    <g stroke="#102537" stroke-width="5" fill="#61e7c3"><circle cx="588" cy="156" r="12"/><circle cx="756" cy="60" r="9"/><circle cx="852" cy="156" r="9"/><circle cx="1020" cy="60" r="13" fill="#ffce67"/></g>
   </g>
-  <circle cx="558" cy="76" r="10" fill="#54e5bd"/>
-  <circle cx="898" cy="136" r="10" fill="#ff7487"/>
 </svg>
